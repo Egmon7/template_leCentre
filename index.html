@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Le Centre — Restaurant Kinshasa</title>
+    <meta
+      name="description"
+      content="Le Centre — restaurant, lounge cigare et terrasse à Kinshasa. Cuisine internationale, chichas, réservation et livraison."
+    />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <meta property="og:title" content="Le Centre — Restaurant Kinshasa" />
+    <meta
+      property="og:description"
+      content="Restaurant, lounge cigare et terrasse au cœur de Kinshasa. Réservez votre table ou commandez en livraison."
+    />
+    <meta property="og:image" content="assets/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--green" aria-label="Navigation principale">
+      <button
+        class="icon-button"
+        id="nav-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="brand" href="#accueil">Le Centre</a>
+      <a class="reserve-link" href="#reservation">Réservation</a>
+    </header>
+
+    <nav class="site-nav" id="site-nav" aria-label="Menu mobile" hidden>
+      <button class="site-nav__backdrop" type="button" aria-label="Fermer le menu" data-nav-close></button>
+      <div class="site-nav__panel">
+        <a class="site-nav__brand" href="#accueil" aria-label="Le Centre">
+          <img src="assets/logo.png" alt="Le Centre" width="140" height="140" />
+        </a>
+        <a class="site-nav__link" href="#accueil">Accueil</a>
+        <a class="site-nav__link" href="menu.html">Notre menu</a>
+        <a class="site-nav__link" href="#reservation">Réservation</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="accueil" class="hero stack-section" aria-label="Le Centre — Restaurant, lounge et terrasse">
+        <img class="hero__media" src="assets/images2.jpg" alt="" width="720" height="900" decoding="async" fetchpriority="high" />
+        <div class="hero__shade" aria-hidden="true"></div>
+      </section>
+
+      <section class="about stack-section">
+        <div class="section-inner about__inner">
+          <p class="about__eyebrow">Bienvenue au Centre</p>
+          <h2>À propos du restaurant</h2>
+          <ul class="about__highlights" aria-label="Nos espaces">
+            <li>Restaurant</li>
+            <li>Lounge cigare</li>
+            <li>Terrasse spacieuse</li>
+          </ul>
+          <p class="about__text">
+            Un cadre idéal au cœur de Kinshasa — salle élégante, lounge cigare et
+            l'une des plus belles terrasses de la ville. Venez vivre l'ambiance Le
+            Centre et savourer une cuisine internationale, des boissons raffinées
+            et nos chichas aux saveurs d'exception.
+          </p>
+          <a class="about__cta" href="#menu">Découvrir notre menu</a>
+        </div>
+      </section>
+
+      <div class="page-content">
+      <section id="menu" class="menu-section">
+        <div class="section-inner">
+          <p class="menu__eyebrow">Notre carte</p>
+          <h2>Explorer notre menu</h2>
+          <div class="menu-grid" aria-label="Catégories du menu">
+            <a class="menu-card" href="menu.html#entrees">
+              <span class="menu-card__media">
+                <img src="assets/shawarwa.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Entrées / Starters</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#salades">
+              <span class="menu-card__media">
+                <img src="assets/salade.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Salades</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#sandwichs">
+              <span class="menu-card__media">
+                <img src="assets/sandwich12.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Sandwichs</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#burgers">
+              <span class="menu-card__media">
+                <img src="assets/burger.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Burgers</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#pizzas">
+              <span class="menu-card__media">
+                <img src="assets/pizza.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Pizzas</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#pates">
+              <span class="menu-card__media">
+                <img src="assets/pates1.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Pâtes</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#plats">
+              <span class="menu-card__media">
+                <img src="assets/frittes.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Plats principaux</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#boissons">
+              <span class="menu-card__media">
+                <img src="assets/boisson.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Boissons</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+            <a class="menu-card" href="menu.html#chicha">
+              <span class="menu-card__media">
+                <img src="assets/chicha.jpg" alt="" />
+                <span class="menu-card__shade"></span>
+              </span>
+              <span class="menu-card__body">
+                <span class="menu-card__label">Chicha</span>
+                <span class="menu-card__cta">Voir la carte →</span>
+              </span>
+            </a>
+          </div>
+
+          <p class="menu-note">Sélectionnez une catégorie pour voir la carte complète</p>
+        </div>
+      </section>
+
+      <section class="signature">
+        <div class="section-inner">
+          <h2>Plat signature</h2>
+          <div class="signature-grid">
+            <img class="signature-grid__large" src="assets/images1.jpg" alt="Plat signature Le Centre" />
+            <img src="assets/images10.jpg" alt="Omelette servie à table" />
+            <img src="assets/images8.jpg" alt="Poisson grillé et frites" />
+            <img src="assets/images6.jpg" alt="Plat grillé avec frites" />
+            <img src="assets/images7.jpg" alt="Salade burrata" />
+          </div>
+        </div>
+      </section>
+
+      <section id="reservation" class="reservation">
+        <div class="section-inner reservation__inner">
+          <header class="reservation__header">
+            <p class="reservation__eyebrow">Réservation</p>
+            <h2>Réservez votre table</h2>
+          </header>
+          <div class="reservation__layout">
+            <aside class="contact-panel" aria-label="Coordonnées">
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" />
+                    <circle cx="12" cy="10" r="2.4" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Adresse</strong>
+                  <p>Rond point Forescom, Immeuble SEDEC,<br />2ème étage, Kinshasa, Congo</p>
+                  <a
+                    class="contact-maps-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Le+Centre+Restaurant+Rond+point+Forescom+SEDEC+Kinshasa"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Ouvrir dans Maps →</a
+                  >
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="12" cy="12" r="8.5" />
+                    <path d="M12 7.5V12l3 2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Horaires</strong>
+                  <p>
+                    Lundi – Dimanche<br />
+                    Déjeuner : 12h – 15h<br />
+                    Dîner : 18h – 23h<br />
+                    <em>Terrasse &amp; lounge selon la météo</em>
+                  </p>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M6.5 4h3l1.6 4.2-2.1 1.5a12.5 12.5 0 0 0 5.3 5.3l1.5-2.1L20 14.5V17.5A2 2 0 0 1 18.2 19.5 16 16 0 0 1 4.5 5.8 2 2 0 0 1 6.5 4Z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Réservation</strong>
+                  <p><a href="tel:+243843000003">+243 843 000 003</a></p>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M3 7.5h11.5v9H3z" />
+                    <path d="M14.5 10H18l2.5 2.5V14l-2.5 2.5h-3.5" />
+                    <circle cx="7.2" cy="12" r="1.1" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Commandes livraison</strong>
+                  <p><a href="tel:+243900706706">+243 900 706 706</a></p>
+                </div>
+              </li>
+            </ul>
+            </aside>
+
+            <form class="booking-form">
+              <p class="booking-form__title">Votre table vous attend</p>
+              <p class="booking-form__hint">La réservation s’envoie par WhatsApp au restaurant.</p>
+              <div class="booking-form__grid">
+                <label class="booking-field">
+                  <span>Date</span>
+                  <input type="date" name="booking-date" required />
+                </label>
+                <label class="booking-field">
+                  <span>Heure</span>
+                  <input type="time" name="booking-time" value="18:00" required />
+                </label>
+                <label class="booking-field">
+                  <span>Personnes</span>
+                  <select name="booking-guests" required>
+                    <option>2 personnes</option>
+                    <option>3 personnes</option>
+                    <option>4 personnes</option>
+                    <option>5 personnes</option>
+                    <option>6+ personnes</option>
+                  </select>
+                </label>
+                <label class="booking-field">
+                  <span>Nom</span>
+                  <input type="text" name="booking-name" placeholder="Votre nom" required />
+                </label>
+                <label class="booking-field booking-field--wide">
+                  <span>Demandes spéciales</span>
+                  <textarea name="booking-notes" rows="2" placeholder="Allergies, occasion…"></textarea>
+                </label>
+              </div>
+              <button class="booking-form__submit" type="submit">Confirmer la réservation</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner site-footer__inner">
+        <img class="site-footer__logo" src="assets/logo.png" alt="Le Centre" width="72" height="72" />
+        <p class="site-footer__brand">Le Centre</p>
+        <p class="site-footer__copy">© <span id="footer-year"></span> Le Centre · Kinshasa</p>
+        <p class="site-footer__address">Rond point Forescom, Immeuble SEDEC, 2ème étage</p>
+        <div class="site-footer__links">
+          <a href="tel:+243843000003">+243 843 000 003</a>
+          <a href="https://www.instagram.com/lecentre.kin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/61553613835095" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="menu.html">Notre menu</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="booking.js"></script>
+    <script src="social-float.js"></script>
+    <script src="nav.js"></script>
+    <script>
+      document.getElementById("footer-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

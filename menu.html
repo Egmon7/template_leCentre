@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu — Le Centre Restaurant Kinshasa</title>
+    <meta
+      name="description"
+      content="Carte complète du Centre : entrées, plats, pizzas, boissons et chichas. Commandez en livraison via WhatsApp à Kinshasa."
+    />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <meta property="og:title" content="Menu — Le Centre Restaurant" />
+    <meta
+      property="og:description"
+      content="Explorez la carte du Centre et commandez vos plats en livraison à Kinshasa."
+    />
+    <meta property="og:image" content="assets/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--green" aria-label="Navigation principale">
+      <button
+        class="icon-button"
+        id="nav-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="brand" href="index.html">Le Centre</a>
+      <a class="reserve-link" href="#reservation">Réservation</a>
+    </header>
+
+    <nav class="site-nav" id="site-nav" aria-label="Menu mobile" hidden>
+      <button class="site-nav__backdrop" type="button" aria-label="Fermer le menu" data-nav-close></button>
+      <div class="site-nav__panel">
+        <a class="site-nav__brand" href="index.html" aria-label="Le Centre">
+          <img src="assets/logo.png" alt="Le Centre" width="140" height="140" />
+        </a>
+        <a class="site-nav__link" href="index.html">Accueil</a>
+        <a class="site-nav__link" href="menu.html">Notre menu</a>
+        <a class="site-nav__link" href="#reservation">Réservation</a>
+      </div>
+    </nav>
+
+    <main class="menu-page">
+      <section class="menu-page__intro">
+        <div class="section-inner menu-page__intro-inner">
+          <p class="menu__eyebrow">Notre carte</p>
+          <h1>Explorer notre menu</h1>
+          <p class="menu-page__lead">
+            Sélectionnez vos plats, boissons ou chichas puis consultez votre commande avant de valider.
+          </p>
+          <nav class="menu-page__nav" id="menu-page-nav" aria-label="Catégories du menu"></nav>
+        </div>
+      </section>
+
+      <div id="menu-sections"></div>
+
+      <section id="reservation" class="reservation">
+        <div class="section-inner reservation__inner">
+          <header class="reservation__header">
+            <p class="reservation__eyebrow">Réservation</p>
+            <h2>Réservez votre table</h2>
+          </header>
+          <div class="reservation__layout">
+            <aside class="contact-panel" aria-label="Coordonnées">
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" />
+                      <circle cx="12" cy="10" r="2.4" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Adresse</strong>
+                    <p>Rond point Forescom, Immeuble SEDEC,<br />2ème étage, Kinshasa, Congo</p>
+                    <a
+                      class="contact-maps-link"
+                      href="https://www.google.com/maps/search/?api=1&query=Le+Centre+Restaurant+Rond+point+Forescom+SEDEC+Kinshasa"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Ouvrir dans Maps →</a
+                    >
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <circle cx="12" cy="12" r="8.5" />
+                      <path d="M12 7.5V12l3 2" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Horaires</strong>
+                    <p>
+                      Lundi – Dimanche<br />
+                      Déjeuner : 12h – 15h<br />
+                      Dîner : 18h – 23h<br />
+                      <em>Terrasse &amp; lounge selon la météo</em>
+                    </p>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <path d="M6.5 4h3l1.6 4.2-2.1 1.5a12.5 12.5 0 0 0 5.3 5.3l1.5-2.1L20 14.5V17.5A2 2 0 0 1 18.2 19.5 16 16 0 0 1 4.5 5.8 2 2 0 0 1 6.5 4Z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Réservation</strong>
+                    <p><a href="tel:+243843000003">+243 843 000 003</a></p>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <path d="M3 7.5h11.5v9H3z" />
+                      <path d="M14.5 10H18l2.5 2.5V14l-2.5 2.5h-3.5" />
+                      <circle cx="7.2" cy="12" r="1.1" fill="currentColor" stroke="none" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Commandes livraison</strong>
+                    <p><a href="tel:+243900706706">+243 900 706 706</a></p>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+
+            <form class="booking-form">
+              <p class="booking-form__title">Votre table vous attend</p>
+              <p class="booking-form__hint">La réservation s’envoie par WhatsApp au restaurant.</p>
+              <div class="booking-form__grid">
+                <label class="booking-field">
+                  <span>Date</span>
+                  <input type="date" name="booking-date" required />
+                </label>
+                <label class="booking-field">
+                  <span>Heure</span>
+                  <input type="time" name="booking-time" value="18:00" required />
+                </label>
+                <label class="booking-field">
+                  <span>Personnes</span>
+                  <select name="booking-guests" required>
+                    <option>2 personnes</option>
+                    <option>3 personnes</option>
+                    <option>4 personnes</option>
+                    <option>5 personnes</option>
+                    <option>6+ personnes</option>
+                  </select>
+                </label>
+                <label class="booking-field">
+                  <span>Nom</span>
+                  <input type="text" name="booking-name" placeholder="Votre nom" required />
+                </label>
+                <label class="booking-field booking-field--wide">
+                  <span>Demandes spéciales</span>
+                  <textarea name="booking-notes" rows="2" placeholder="Allergies, occasion…"></textarea>
+                </label>
+              </div>
+              <button class="booking-form__submit" type="submit">Confirmer la réservation</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="order-cart" id="order-cart" hidden>
+      <p class="order-cart__count" id="order-cart-count">0 article sélectionné</p>
+      <button class="order-cart__btn" id="order-cart-view" type="button">
+        Voir les commandes
+      </button>
+    </aside>
+
+    <div class="order-modal" id="order-modal" hidden role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <button class="order-modal__backdrop" type="button" aria-label="Fermer"></button>
+      <div class="order-modal__panel">
+        <button class="order-modal__close" type="button" aria-label="Fermer">×</button>
+        <p class="order-modal__category" id="order-modal-category"></p>
+        <h2 id="order-modal-title"></h2>
+        <p class="order-modal__desc" id="order-modal-desc"></p>
+        <p class="order-modal__price" id="order-modal-price"></p>
+        <label class="order-modal__qty">
+          <span>Quantité</span>
+          <input id="order-modal-qty" type="number" min="1" value="1" />
+        </label>
+        <div class="order-modal__actions">
+          <button class="order-modal__add" id="order-modal-add" type="button">Ajouter à ma commande</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-modal" id="cart-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+      <button class="order-modal__backdrop" type="button" aria-label="Fermer"></button>
+      <div class="order-modal__panel cart-modal__panel">
+        <button class="cart-modal__close" type="button" aria-label="Fermer">×</button>
+        <p class="order-modal__category">Votre sélection</p>
+        <h2 id="cart-modal-title">Ma commande</h2>
+        <ul class="cart-modal__list" id="cart-modal-list"></ul>
+        <p class="cart-modal__empty" id="cart-modal-empty" hidden>Aucun article sélectionné.</p>
+        <div class="cart-modal__customer">
+          <label class="cart-modal__field">
+            <span>Votre nom</span>
+            <input id="cart-customer-name" type="text" placeholder="Nom complet" autocomplete="name" />
+          </label>
+          <label class="cart-modal__field">
+            <span>Adresse de livraison</span>
+            <input id="cart-customer-address" type="text" placeholder="Quartier, rue, repère…" autocomplete="street-address" />
+          </label>
+        </div>
+        <p class="cart-modal__total-line">
+          Total estimé : <strong id="cart-modal-total">—</strong>
+        </p>
+        <p class="cart-modal__note">Frais de livraison et délai à confirmer par téléphone.</p>
+        <div class="cart-modal__actions">
+          <button class="order-modal__delivery" id="cart-modal-delivery" type="button">
+            Demander une livraison
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="section-inner site-footer__inner">
+        <img class="site-footer__logo" src="assets/logo.png" alt="Le Centre" width="72" height="72" />
+        <p class="site-footer__brand">Le Centre</p>
+        <p class="site-footer__copy">© <span id="footer-year"></span> Le Centre · Kinshasa</p>
+        <p class="site-footer__address">Rond point Forescom, Immeuble SEDEC, 2ème étage</p>
+        <div class="site-footer__links">
+          <a href="tel:+243843000003">+243 843 000 003</a>
+          <a href="https://www.instagram.com/lecentre.kin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/61553613835095" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="index.html">Accueil</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="menu-data.js"></script>
+    <script src="menu-page.js"></script>
+    <script src="booking.js"></script>
+    <script src="social-float.js"></script>
+    <script src="nav.js"></script>
+    <script>
+      document.getElementById("footer-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
