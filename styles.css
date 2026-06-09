@@ -213,7 +213,8 @@ body.nav-open {
 }
 
 .hero {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 1;
   width: 100%;
   height: 100vh;
@@ -985,6 +986,27 @@ body.menu-open {
     min-height: 100svh;
   }
 
+  .hero__media {
+    min-width: unset;
+    min-height: unset;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    transform: translate(-50%, -50%);
+  }
+
+  .hero__shade {
+    background: linear-gradient(
+      180deg,
+      rgba(32, 50, 40, 0.04) 0%,
+      transparent 38%,
+      transparent 72%,
+      rgba(20, 58, 43, 0.2) 90%,
+      rgba(20, 58, 43, 0.45) 100%
+    );
+  }
+
   .section-inner {
     padding: 54px 22px;
   }
@@ -1155,8 +1177,18 @@ body.menu-open {
   }
 
   .booking-form__grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 12px;
+  }
+
+  .booking-field span {
+    font-size: 0.7rem;
+  }
+
+  .booking-field input,
+  .booking-field select {
+    padding: 9px 10px;
+    font-size: 0.86rem;
   }
 
   .booking-form__submit {
